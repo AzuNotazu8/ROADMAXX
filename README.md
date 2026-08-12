@@ -30,30 +30,7 @@ The system combines **inertial sensing, camera input, and GPS data** with a Rasp
 
 At a high level, RoadMax follows this pipeline:
 
-
-   ┌─────────────┐
-   │    Sensors  │
-   │ IMU + GPS   │
-   │   + Camera  │
-   └──────┬──────┘
-          │
-          ▼
-   ┌─────────────┐
-   │ Raspberry Pi│
-   │   Processing│
-   └──────┬──────┘
-          │
-          ▼
-   ┌─────────────┐
-   │ Crash Event │
-   │  Detection  │
-   └──────┬──────┘
-          │
-          ▼
-   ┌─────────────┐
-   │ Event Data  │
-   │ + Location  │
-   └─────────────┘
+<img width="345" height="710" alt="image" src="https://github.com/user-attachments/assets/d6895aa4-e100-4445-b8c6-49a0ac5722f5" />
 
 
 The system continuously monitors sensor data and processes relevant information on the Raspberry Pi. When a potential crash event is identified, location and other available information can be associated with the event.
